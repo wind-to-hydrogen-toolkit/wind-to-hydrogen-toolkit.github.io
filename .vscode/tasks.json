@@ -6,7 +6,7 @@
         {
             "label": "update",
             "type": "shell",
-            "command": "rm Gemfile.lock && gem install bundler && bundle update",
+            "command": "rm Gemfile.lock && gem install bundler && bundle update --all",
             "problemMatcher": [],
             "group": {
                 "kind": "build",
